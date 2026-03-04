@@ -6,12 +6,6 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
 const snapshot = async () => {
-  // Write your code here
-  // Recursively scan workspace directory
-  // Write snapshot.json with:
-  // - rootPath: absolute path to workspace
-  // - entries: flat array of relative paths and metadata
-
   const rootPath = resolve(__dirname, 'workspace');
   const pathToJson = resolve(__dirname, 'snapshot.json');
 
