@@ -1,0 +1,2 @@
+Из a txt
+console.log('js');
