@@ -5,6 +5,5 @@ import { parentPort, workerData } from 'worker_threads';
 // Send back to main thread
 
 parentPort.on('message', (data) => {
-  console.log(data)
   parentPort.postMessage(data.slice().sort((a, b) => a - b));
 });
